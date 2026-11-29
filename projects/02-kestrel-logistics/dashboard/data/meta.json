@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-28T09:54:37+00:00",
+  "built_at": "2026-11-29T09:57:35+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-09-01",
   "fixed_period": true,
@@ -12,27 +12,27 @@
     },
     "mart_lane_economics": {
       "rows": 50,
-      "bytes": 10803
+      "bytes": 10810
     },
     "mart_failed_deliveries": {
       "rows": 10431,
-      "bytes": 122517
+      "bytes": 123118
     },
     "mart_fuel_outliers": {
       "rows": 124,
-      "bytes": 7951
+      "bytes": 7918
     },
     "mart_sla_performance": {
       "rows": 288,
-      "bytes": 9112
+      "bytes": 9126
     },
     "mart_load_factor": {
       "rows": 68,
-      "bytes": 6819
+      "bytes": 6838
     },
     "agg_trip_monthly": {
       "rows": 505,
-      "bytes": 27799
+      "bytes": 27870
     },
     "dim_lane": {
       "rows": 29,
@@ -68,7 +68,7 @@
         "n": "02",
         "id": "doors",
         "title": "Deliveries done twice",
-        "v": 6509248.03,
+        "v": 6509249.7,
         "f": "Rc",
         "note": "a year, 6 sites cause most of it"
       },
@@ -101,7 +101,7 @@
         "id": "close",
         "title": "What it is worth",
         "close": true,
-        "v": 19716161.11,
+        "v": 19716162.78,
         "f": "Rc",
         "note": "71.5% of the R27.6m the business earns"
       }
