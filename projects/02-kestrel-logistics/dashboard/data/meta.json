@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-29T09:57:35+00:00",
+  "built_at": "2026-11-30T11:13:29+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-09-01",
   "fixed_period": true,
@@ -8,31 +8,31 @@
   "tables": {
     "mart_opportunity_bridge": {
       "rows": 6,
-      "bytes": 4093
+      "bytes": 4095
     },
     "mart_lane_economics": {
       "rows": 50,
-      "bytes": 10810
+      "bytes": 10715
     },
     "mart_failed_deliveries": {
       "rows": 10431,
-      "bytes": 123118
+      "bytes": 123459
     },
     "mart_fuel_outliers": {
       "rows": 124,
-      "bytes": 7918
+      "bytes": 7917
     },
     "mart_sla_performance": {
       "rows": 288,
-      "bytes": 9126
+      "bytes": 9132
     },
     "mart_load_factor": {
       "rows": 68,
-      "bytes": 6838
+      "bytes": 6845
     },
     "agg_trip_monthly": {
       "rows": 505,
-      "bytes": 27870
+      "bytes": 27784
     },
     "dim_lane": {
       "rows": 29,
@@ -60,7 +60,7 @@
         "n": "01",
         "id": "corridors",
         "title": "Empty return legs",
-        "v": 5526107.12,
+        "v": 5530632.79,
         "f": "Rc",
         "note": "lost a year on 12 corridors"
       },
@@ -68,7 +68,7 @@
         "n": "02",
         "id": "doors",
         "title": "Deliveries done twice",
-        "v": 6509249.7,
+        "v": 6509218.06,
         "f": "Rc",
         "note": "a year, 6 sites cause most of it"
       },
@@ -76,7 +76,7 @@
         "n": "03",
         "id": "thirsty",
         "title": "Thirsty trucks",
-        "v": 2467347.12,
+        "v": 2466906.46,
         "f": "Rc",
         "note": "a year of excess diesel on 7 vehicles"
       },
@@ -101,7 +101,7 @@
         "id": "close",
         "title": "What it is worth",
         "close": true,
-        "v": 19716162.78,
+        "v": 19720216.15,
         "f": "Rc",
         "note": "71.5% of the R27.6m the business earns"
       }
