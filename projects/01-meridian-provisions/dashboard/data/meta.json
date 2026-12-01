@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-30T11:13:19+00:00",
+  "built_at": "2026-12-01T18:48:27+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-08-31",
   "fixed_period": true,
@@ -12,31 +12,31 @@
     },
     "mart_margin_waterfall": {
       "rows": 238,
-      "bytes": 16302
+      "bytes": 16314
     },
     "mart_promo_performance": {
       "rows": 2558,
-      "bytes": 224348
+      "bytes": 224418
     },
     "mart_discount_trend": {
       "rows": 9114,
-      "bytes": 610021
+      "bytes": 610023
     },
     "mart_stockout_impact": {
       "rows": 108,
-      "bytes": 5665
+      "bytes": 5668
     },
     "mart_dead_stock": {
       "rows": 393,
-      "bytes": 19522
+      "bytes": 19330
     },
     "agg_sales_monthly": {
       "rows": 834,
-      "bytes": 57323
+      "bytes": 57356
     },
     "agg_product_month": {
       "rows": 3096,
-      "bytes": 209676
+      "bytes": 209645
     },
     "dim_product": {
       "rows": 131,
@@ -54,17 +54,17 @@
       "kicker": [
         "Revenue grew ",
         {
-          "v": 11.873662036007149,
+          "v": 11.87366203600686,
           "f": "signedPct"
         },
         ". Gross profit grew ",
         {
-          "v": 4.0619959058383115,
+          "v": 4.061995905838134,
           "f": "signedPct"
         },
         "."
       ],
-      "v": 12615619.396513104,
+      "v": 12615619.396512955,
       "f": "Rc",
       "label": "of gross profit did not arrive, despite the revenue that should have carried it"
     },
@@ -73,7 +73,7 @@
         "n": "01",
         "id": "water",
         "title": "The range sold at a loss",
-        "v": -3849402.890077585,
+        "v": -3849402.8900775905,
         "f": "Rc",
         "note": "contribution on bottled water, after freight and rebates"
       },
@@ -89,7 +89,7 @@
         "n": "03",
         "id": "discount",
         "title": "The discount nobody reset",
-        "v": 3894718.0313697467,
+        "v": 3894718.0313697476,
         "f": "Rc",
         "note": "revenue forgone in twelve months on one account"
       },
@@ -105,7 +105,7 @@
         "n": "05",
         "id": "dead",
         "title": "Stock nobody is buying",
-        "v": 401257.94000000006,
+        "v": 401257.93999999994,
         "f": "Rc",
         "note": "of discontinued stock sitting at cost"
       }
