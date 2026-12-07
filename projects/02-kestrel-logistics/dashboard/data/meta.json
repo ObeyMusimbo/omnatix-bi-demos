@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-06T10:00:38+00:00",
+  "built_at": "2026-12-07T11:07:23+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-09-01",
   "fixed_period": true,
@@ -12,27 +12,27 @@
     },
     "mart_lane_economics": {
       "rows": 50,
-      "bytes": 10802
+      "bytes": 10808
     },
     "mart_failed_deliveries": {
       "rows": 10431,
-      "bytes": 123163
+      "bytes": 123108
     },
     "mart_fuel_outliers": {
       "rows": 124,
-      "bytes": 7934
+      "bytes": 7946
     },
     "mart_sla_performance": {
       "rows": 288,
-      "bytes": 9127
+      "bytes": 9132
     },
     "mart_load_factor": {
       "rows": 68,
-      "bytes": 6849
+      "bytes": 6843
     },
     "agg_trip_monthly": {
       "rows": 505,
-      "bytes": 27852
+      "bytes": 27797
     },
     "dim_lane": {
       "rows": 29,
