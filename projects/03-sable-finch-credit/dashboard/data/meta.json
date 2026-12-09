@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-08T12:55:50+00:00",
+  "built_at": "2026-12-09T14:25:24+00:00",
   "data_from": "2024-09-01",
   "data_through": "2026-08-31",
   "fixed_period": true,
@@ -12,19 +12,19 @@
     },
     "mart_vintage": {
       "rows": 2691,
-      "bytes": 37707
+      "bytes": 37656
     },
     "mart_branch_risk": {
       "rows": 216,
-      "bytes": 10311
+      "bytes": 10369
     },
     "mart_affordability": {
       "rows": 648,
-      "bytes": 22386
+      "bytes": 22443
     },
     "mart_topup_masking": {
       "rows": 852,
-      "bytes": 34877
+      "bytes": 34853
     },
     "mart_debit_order": {
       "rows": 12,

@@ -13,8 +13,8 @@ All money is South African rand, excluding VAT.
 | Measure | TTM |
 |---|---|
 | Revenue | R243,339,163 |
-| Cost | R215,781,853 |
-| Contribution | R27,557,310 (11.3%) |
+| Cost | R215,781,883 |
+| Contribution | R27,557,280 (11.3%) |
 | Kilometres | 12,435,053 |
 | Earned per kilometre | R19.57 |
 | Spent per kilometre | R17.35 |
@@ -29,14 +29,14 @@ turns is carrying nothing, and until today nobody was charged for it.
 
 | Driver | Worth | Share | Finding |
 |---|---|---|---|
-| _Contribution earned in the last twelve months_ | _R27,557,310_ | | |
+| _Contribution earned in the last twelve months_ | _R27,557,280_ | | |
 | Corridors that fund their own empty return | R5,530,633 | 28.1% | 1 |
-| Deliveries that had to be done twice | R6,509,220 | 33.0% | 2 |
+| Deliveries that had to be done twice | R6,509,221 | 33.0% | 2 |
 | Vehicles burning more than their class | R2,466,906 | 12.5% | 3 |
 | Service penalties on the anchor account | R5,213,459 | 26.4% | 4 |
-| **Contribution with the same fleet and the same customers** | **R47,277,528** | | |
+| **Contribution with the same fleet and the same customers** | **R47,277,499** | | |
 
-**R19,720,218 identified against R27,557,310 earned, or 71.6% of
+**R19,720,219 identified against R27,557,280 earned, or 71.6% of
 contribution.** Four findings, each worth 13% to 33% of the
 total, on the same fleet serving the same customers with nothing new bought. Every step covers
 the same twelve months.
@@ -76,7 +76,7 @@ rate card is.
 ## Finding 2: deliveries that had to be done twice
 
 3,334 drops failed on first attempt in the last twelve months, 4.0% of
-everything delivered, costing **R6,509,220** in journeys that earned nothing.
+everything delivered, costing **R6,509,221** in journeys that earned nothing.
 
 | Site | Failure rate | Failed drops | Cost | Usual reason |
 |---|---|---|---|---|
