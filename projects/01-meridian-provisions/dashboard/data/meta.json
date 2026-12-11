@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-10T16:30:55+00:00",
+  "built_at": "2026-12-11T17:46:01+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-08-31",
   "fixed_period": true,
@@ -12,19 +12,19 @@
     },
     "mart_margin_waterfall": {
       "rows": 238,
-      "bytes": 16274
+      "bytes": 16281
     },
     "mart_promo_performance": {
       "rows": 2558,
-      "bytes": 224275
+      "bytes": 224278
     },
     "mart_discount_trend": {
       "rows": 9114,
-      "bytes": 610236
+      "bytes": 610200
     },
     "mart_stockout_impact": {
       "rows": 108,
-      "bytes": 5680
+      "bytes": 5676
     },
     "mart_dead_stock": {
       "rows": 393,
@@ -32,11 +32,11 @@
     },
     "agg_sales_monthly": {
       "rows": 834,
-      "bytes": 57258
+      "bytes": 57350
     },
     "agg_product_month": {
       "rows": 3096,
-      "bytes": 209478
+      "bytes": 209700
     },
     "dim_product": {
       "rows": 131,
@@ -54,17 +54,17 @@
       "kicker": [
         "Revenue grew ",
         {
-          "v": 11.873662036006593,
+          "v": 11.873662036006905,
           "f": "signedPct"
         },
         ". Gross profit grew ",
         {
-          "v": 4.06199590583769,
+          "v": 4.061995905837623,
           "f": "signedPct"
         },
         "."
       ],
-      "v": 12615619.396513253,
+      "v": 12615619.39651388,
       "f": "Rc",
       "label": "of gross profit did not arrive, despite the revenue that should have carried it"
     },
@@ -73,7 +73,7 @@
         "n": "01",
         "id": "water",
         "title": "The range sold at a loss",
-        "v": -3849402.8900775877,
+        "v": -3849402.89007759,
         "f": "Rc",
         "note": "contribution on bottled water, after freight and rebates"
       },
@@ -89,7 +89,7 @@
         "n": "03",
         "id": "discount",
         "title": "The discount nobody reset",
-        "v": 3894718.031369752,
+        "v": 3894718.0313697495,
         "f": "Rc",
         "note": "revenue forgone in twelve months on one account"
       },
