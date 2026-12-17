@@ -27,7 +27,7 @@
     "n": "01",
     "id": "corridors",
     "title": "Empty return legs",
-    "v": 5531032.21,
+    "v": 5530472.76,
     "f": "Rc",
     "note": "lost a year on 12 corridors"
    },
@@ -68,9 +68,9 @@
     "id": "close",
     "title": "What it is worth",
     "close": true,
-    "v": 19720614.37,
+    "v": 19720054.92,
     "f": "Rc",
-    "note": "71.6% of the R27.6m the business earns"
+    "note": "71.5% of the R27.6m the business earns"
    }
   ]
  },
