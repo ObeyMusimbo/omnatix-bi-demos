@@ -35,7 +35,7 @@
     "n": "02",
     "id": "doors",
     "title": "Deliveries done twice",
-    "v": 6509246.83,
+    "v": 6509248.03,
     "f": "Rc",
     "note": "a year, 6 sites cause most of it"
    },
@@ -68,7 +68,7 @@
     "id": "close",
     "title": "What it is worth",
     "close": true,
-    "v": 19715201.04,
+    "v": 19715202.24,
     "f": "Rc",
     "note": "71.5% of the R27.6m the business earns"
    }
