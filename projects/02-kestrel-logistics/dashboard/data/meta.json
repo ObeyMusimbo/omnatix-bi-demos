@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-23T08:26:59+00:00",
+  "built_at": "2026-12-24T08:25:36+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-09-01",
   "fixed_period": true,
@@ -12,27 +12,27 @@
     },
     "mart_lane_economics": {
       "rows": 50,
-      "bytes": 10811
+      "bytes": 10723
     },
     "mart_failed_deliveries": {
       "rows": 10431,
-      "bytes": 123543
+      "bytes": 124081
     },
     "mart_fuel_outliers": {
       "rows": 124,
-      "bytes": 7929
+      "bytes": 7915
     },
     "mart_sla_performance": {
       "rows": 288,
-      "bytes": 9127
+      "bytes": 9121
     },
     "mart_load_factor": {
       "rows": 68,
-      "bytes": 6848
+      "bytes": 6841
     },
     "agg_trip_monthly": {
       "rows": 505,
-      "bytes": 27860
+      "bytes": 27827
     },
     "dim_lane": {
       "rows": 29,
@@ -60,7 +60,7 @@
         "n": "01",
         "id": "corridors",
         "title": "Empty return legs",
-        "v": 5531353.3,
+        "v": 5530394.43,
         "f": "Rc",
         "note": "lost a year on 12 corridors"
       },
@@ -101,9 +101,9 @@
         "id": "close",
         "title": "What it is worth",
         "close": true,
-        "v": 19720965.43,
+        "v": 19720006.56,
         "f": "Rc",
-        "note": "71.6% of the R27.6m the business earns"
+        "note": "71.5% of the R27.6m the business earns"
       }
     ],
     "filter": {
