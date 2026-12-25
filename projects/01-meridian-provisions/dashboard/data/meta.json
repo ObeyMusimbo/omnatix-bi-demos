@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-24T08:25:29+00:00",
+  "built_at": "2026-12-25T08:42:12+00:00",
   "data_from": "2024-09-02",
   "data_through": "2026-08-31",
   "fixed_period": true,
@@ -12,19 +12,19 @@
     },
     "mart_margin_waterfall": {
       "rows": 238,
-      "bytes": 16320
+      "bytes": 16318
     },
     "mart_promo_performance": {
       "rows": 2558,
-      "bytes": 224304
+      "bytes": 224330
     },
     "mart_discount_trend": {
       "rows": 9114,
-      "bytes": 610058
+      "bytes": 609941
     },
     "mart_stockout_impact": {
       "rows": 108,
-      "bytes": 5663
+      "bytes": 5670
     },
     "mart_dead_stock": {
       "rows": 393,
@@ -32,11 +32,11 @@
     },
     "agg_sales_monthly": {
       "rows": 834,
-      "bytes": 57389
+      "bytes": 57357
     },
     "agg_product_month": {
       "rows": 3096,
-      "bytes": 209698
+      "bytes": 209747
     },
     "dim_product": {
       "rows": 131,
@@ -54,17 +54,17 @@
       "kicker": [
         "Revenue grew ",
         {
-          "v": 11.873662036007016,
+          "v": 11.873662036006927,
           "f": "signedPct"
         },
         ". Gross profit grew ",
         {
-          "v": 4.061995905838489,
+          "v": 4.061995905837867,
           "f": "signedPct"
         },
         "."
       ],
-      "v": 12615619.396512568,
+      "v": 12615619.396513492,
       "f": "Rc",
       "label": "of gross profit did not arrive, despite the revenue that should have carried it"
     },
@@ -73,7 +73,7 @@
         "n": "01",
         "id": "water",
         "title": "The range sold at a loss",
-        "v": -3849402.890077591,
+        "v": -3849402.890077592,
         "f": "Rc",
         "note": "contribution on bottled water, after freight and rebates"
       },
@@ -89,7 +89,7 @@
         "n": "03",
         "id": "discount",
         "title": "The discount nobody reset",
-        "v": 3894718.031369743,
+        "v": 3894718.031369746,
         "f": "Rc",
         "note": "revenue forgone in twelve months on one account"
       },
