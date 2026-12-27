@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-26T08:17:41+00:00",
+  "built_at": "2026-12-27T08:23:25+00:00",
   "data_from": "2024-09-01",
   "data_through": "2026-08-31",
   "fixed_period": true,
@@ -12,19 +12,19 @@
     },
     "mart_vintage": {
       "rows": 2691,
-      "bytes": 37925
+      "bytes": 37816
     },
     "mart_branch_risk": {
       "rows": 216,
-      "bytes": 10364
+      "bytes": 10356
     },
     "mart_affordability": {
       "rows": 648,
-      "bytes": 22324
+      "bytes": 22442
     },
     "mart_topup_masking": {
       "rows": 852,
-      "bytes": 34946
+      "bytes": 34878
     },
     "mart_debit_order": {
       "rows": 12,
@@ -40,7 +40,7 @@
     },
     "dim_branch": {
       "rows": 9,
-      "bytes": 1397
+      "bytes": 1398
     }
   },
   "currency": "ZAR",
